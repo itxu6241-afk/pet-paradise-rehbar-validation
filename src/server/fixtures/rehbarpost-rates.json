@@ -113,7 +113,7 @@
             "village_name": "",
             "is_rolled_out": true,
             "spds_id": "",
-            "idc_id": office-synthetic-001,
+            "idc_id": 1111,
             "idc_name": "Synthetic Origin Office"
           },
           "deliveryHub": {
@@ -128,7 +128,7 @@
             "village_name": "",
             "is_rolled_out": true,
             "spds_id": "",
-            "idc_id": office-synthetic-002,
+            "idc_id": 2222,
             "idc_name": "Synthetic Destination Office"
           },
           "shippingMode": "surface",
