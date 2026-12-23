@@ -4,7 +4,7 @@ import { test } from "node:test";
 import { chooseCheapestRehbarPostOption, evaluateRehbarPostServiceability, extractRehbarShipmentArtifacts, extractRehbarTrackingSnapshot, mapRehbarPostResponse } from "./rehbarpost.ts";
 
 const fixture = JSON.parse(
-  readFileSync(new URL("./fixtures/rehbarpost-rates-111111-222222.json", import.meta.url), "utf8"),
+  readFileSync(new URL("./fixtures/rehbarpost-rates.json", import.meta.url), "utf8"),
 ) as unknown;
 
 test("maps the captured warehouse and all four courier quotes", () => {
