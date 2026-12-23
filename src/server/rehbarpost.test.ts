@@ -14,7 +14,7 @@ test("maps the captured warehouse and all four courier quotes", () => {
   assert.equal(mapped.origin, "111111");
   assert.equal(mapped.destination, "222222");
   assert.equal(mapped.warehouses.length, 1);
-  assert.equal(mapped.warehouses[0].city, "Pulwama");
+  assert.equal(mapped.warehouses[0].city, "Synthetic Origin City");
   assert.equal(mapped.warehouses[0].pinCode, "111111");
   assert.equal(mapped.warehouses[0].isDefault, true);
   assert.equal(mapped.rates.length, 4);
