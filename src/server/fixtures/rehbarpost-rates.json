@@ -1,0 +1,198 @@
+{
+  "connected": true,
+  "origin": "111111",
+  "destination": "222222",
+  "warehouses": {
+    "total": 1,
+    "warehouses": [
+      {
+        "_id": "warehouse-synthetic-001",
+        "companyId": 13037,
+        "externalName": "[redacted]",
+        "name": "[redacted]",
+        "address": "[redacted]",
+        "landmark": "[redacted]",
+        "state": "Jammu and Kashmir",
+        "city": "Synthetic Origin City",
+        "pinCode": "111111",
+        "email": "[redacted]",
+        "phone": "[redacted]",
+        "default": true,
+        "active": true,
+        "externalWarehouseId": "",
+        "createdAt": "2026-11-13T09:02:20.320Z",
+        "updatedAt": "2026-11-13T09:02:20.320Z",
+        "__v": 0
+      }
+    ]
+  },
+  "rates": {
+    "rates": [
+      {
+        "rateId": "rate-synthetic-001",
+        "companyId": 0,
+        "shippingMode": "surface",
+        "carrier": "rehbarpost",
+        "courier": "Rehbar Express 2 Kg",
+        "maxWeight": 2,
+        "applicableWeight": 5,
+        "codCharges": 40,
+        "forward": 140,
+        "rto": 140,
+        "zone": "zoneB",
+        "meta": {
+          "carrier": "rehbarpost",
+          "pickup": true,
+          "prepaid": true,
+          "cod": true,
+          "pickupHub": {
+            "hubId": "hub-synthetic-001",
+            "hubName": "Synthetic Origin City",
+            "zone": "Tral/Awantipora"
+          },
+          "deliveryHub": {
+            "hubId": "hub-synthetic-002",
+            "hubName": "Synthetic Destination City",
+            "zone": "Karan Nagar/Lalchock/Rajbagh/Dalgate/Sonwar"
+          },
+          "origin": "111111",
+          "dest": "222222",
+          "SMF": false
+        }
+      },
+      {
+        "rateId": "rate-synthetic-002",
+        "companyId": 0,
+        "shippingMode": "surface",
+        "carrier": "delhivery-5",
+        "courier": "Delhivery Surface 5kg",
+        "maxWeight": 5,
+        "applicableWeight": 5,
+        "codCharges": 40,
+        "forward": 210.03,
+        "rto": 210.03,
+        "zone": "zoneB",
+        "meta": {
+          "carrier": "delhivery-5",
+          "pickup": true,
+          "cod": true,
+          "prepaid": true,
+          "sameDay": false,
+          "nextDay": false,
+          "tat": null
+        }
+      },
+      {
+        "rateId": "rate-synthetic-003",
+        "companyId": 0,
+        "shippingMode": "surface",
+        "carrier": "indiapost",
+        "courier": "India Post 2Kg",
+        "maxWeight": 2,
+        "applicableWeight": 5,
+        "codCharges": 40,
+        "forward": 224,
+        "rto": 0,
+        "zone": "zoneB",
+        "meta": {
+          "carrier": "indiapost",
+          "pickup": true,
+          "prepaid": true,
+          "cod": true,
+          "origin": "111111",
+          "dest": "222222",
+          "pickupHub": {
+            "pincode": 111111,
+            "office_name": "Synthetic Origin Office",
+            "office_id": "office-synthetic-001",
+            "office_type_code": "SPO",
+            "state_name": "Jammu and Kashmir",
+            "delivery_office_flag": true,
+            "city_name": "",
+            "taluk_name": "",
+            "village_name": "",
+            "is_rolled_out": true,
+            "spds_id": "",
+            "idc_id": office-synthetic-001,
+            "idc_name": "Synthetic Origin Office"
+          },
+          "deliveryHub": {
+            "pincode": 222222,
+            "office_name": "Synthetic Destination Office",
+            "office_id": "office-synthetic-002",
+            "office_type_code": "IDC",
+            "state_name": "Jammu and Kashmir",
+            "delivery_office_flag": true,
+            "city_name": "SRINAGAR",
+            "taluk_name": "SRINAGAR",
+            "village_name": "",
+            "is_rolled_out": true,
+            "spds_id": "",
+            "idc_id": office-synthetic-002,
+            "idc_name": "Synthetic Destination Office"
+          },
+          "shippingMode": "surface",
+          "product": "BUSINESS_PARCEL",
+          "tariff": {
+            "carrier": "indiapost",
+            "product": "BUSINESS_PARCEL",
+            "shippingMode": "surface",
+            "serviceability": true,
+            "chargeableWeight": 5000,
+            "baseTariff": 140,
+            "codCharges": 0,
+            "tax": 26,
+            "total": 166,
+            "currency": "INR",
+            "realData": {
+              "success": true,
+              "product_code": "BUSINESS_PARCEL",
+              "article_type": "Business Parcel",
+              "weight": 5000,
+              "chargeable_weight": 5000,
+              "source_pincode": 111111,
+              "destination_pincode": 222222,
+              "is_local": false,
+              "distance_km": 0,
+              "base_tariff": 140,
+              "vas_charges": {},
+              "cod_charges": 0,
+              "cgst": 13,
+              "sgst": 13,
+              "total_tax": 26,
+              "final_amount": 166,
+              "currency": "INR",
+              "is_document": false,
+              "delivery_type": "Inter-city",
+              "timestamp": "2026-12-17T11:32:13.759Z"
+            }
+          },
+          "tariffError": null,
+          "note": "Office eligibility found. Confirm contract-level pickup and COD enablement."
+        }
+      },
+      {
+        "rateId": "rate-synthetic-004",
+        "companyId": 0,
+        "shippingMode": "express",
+        "carrier": "delhivery-express",
+        "courier": "Delhivery Express",
+        "maxWeight": 0.5,
+        "applicableWeight": 5,
+        "codCharges": 40,
+        "forward": 554.27,
+        "rto": 554.27,
+        "zone": "zoneB",
+        "meta": {
+          "carrier": "delhivery-express",
+          "pickup": true,
+          "cod": true,
+          "prepaid": true,
+          "sameDay": false,
+          "nextDay": false,
+          "tat": null
+        }
+      }
+    ]
+  }
+}
