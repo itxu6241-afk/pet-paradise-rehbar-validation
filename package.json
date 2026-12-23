@@ -1,0 +1,8 @@
+{
+  "name": "pet-paradise-rehbar-validation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/server/rehbarpost.test.ts"
+  }
+}
